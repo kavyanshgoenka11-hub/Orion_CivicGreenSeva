@@ -1,0 +1,9 @@
+
+{
+  "name": "CivicGreen",
+  "description": "A smart civic reporting platform that empowers citizens to report urban issues and helps authorities resolve them using AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
