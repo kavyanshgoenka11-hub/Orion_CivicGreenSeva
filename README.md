@@ -1,3 +1,14 @@
+## 🤝 Collaboration
+ 
+This project is a collaborative effort between:
+ 
+- **Shrutika Patil**
+- **Kavyansh Goenka**
+ 
+The project was developed jointly, with contributions in design, development, and implementation from both collaborators.  
+The repository has been published and managed by Kavyansh Goenka.
+
+
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
